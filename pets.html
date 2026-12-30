@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="VIEWPORT" content="width=device-width, initial-scale=1.0">
+		<title> круглеки </title>
+		<link href="ico.ico" rel="ICON">
+			<style>
+				body{
+					font-family: "Comic Sans MS", "Comic Sans", cursive;
+					margin: 0;
+					zoom: 0.8;
+					display: block;
+					flex-direction: column;
+					align-items: center;
+					justify-content: flex-start;
+					gap: 20px;
+					padding-top: 20px;
+				}
+			</style>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<a href="index.html" class="horsehorsehorse">
+			<img src="img/gif/horsewalk.gif" style="width: 200px; display: flex;">
+		</a>
+		
+		<div class="maruflex">
+			<img class="maru" src="img/pets1.png" data-sound="honk.mp3">
+			<img class="maru" src="img/pets2.png" data-sound="honk.mp3">
+			<img class="maru" src="img/pets3.png" data-sound="honk.mp3">
+			<img class="maru" src="img/pets4.png" data-sound="honk.mp3">
+			<img class="maru" src="img/pets5.png" data-sound="honk.mp3">
+		</div>
+	
+		<script>
+			const sounds = {}; 
+			document.querySelectorAll('.maru').forEach(el => {
+				const src = el.dataset.sound;
+				const audio = new Audio(src);
+				audio.preload = "auto";
+				sounds[src] = audio;
+
+				el.addEventListener('click', () => {
+					el.classList.remove('bounce');
+					void el.offsetWidth;
+					el.classList.add('bounce');
+
+					const a = sounds[src];
+					a.currentTime = 0;
+					a.play().catch(() => {});
+				});
+
+				el.addEventListener('animationend', () => {
+					el.classList.remove('bounce');
+				});
+			});
+		</script>
+
+	
+	</body>
+</html>

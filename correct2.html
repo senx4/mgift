@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="VIEWPORT" content="width=device-width, initial-scale=1.0">
+		<title> // ☢☢☢ // </title>
+		<script>
+			let titleText = document.title;
+			setInterval(() => {
+			  titleText = titleText.substring(1) + titleText.charAt(0);
+			  document.title = titleText;
+			}, 250);
+		</script>
+		<link href="ico.ico" rel="ICON">
+			<style>
+				body{
+					margin: 0;
+					background: black;
+					padding: 0;
+					height: 100%;
+					overflow: hidden;
+					font-family: "Comic Sans MS", "Comic Sans", cursive;
+					
+				}
+			</style>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<img id="yaderkabg" src="img/rpgmbg.jpe">
+		<a href="index.html" class="horsehorsehorse">
+			<img src="img/gif/horsewalk.gif" style="width: 200px; display: block; padding: 30px;">
+		</a>
+		<div id="yaderkaadd">
+			<img src="img/gif/sonicchristmas.gif" style="width: 180px;">
+			здесь должна была быть лошадь<br>но она стесняется поэтому<br>вместо неё бегает сонек он<br>поздравляет вас с новой гадой
+		</div>
+		<div id="gastermessageadd">
+			//TY RAZGADALA ZAGADKU ZELYONOGO GASTER I TEPER' TY MOJESH SDELAT TO CHTO SDELAL BY GASTER........ S NOVYM GODOM.
+		</div>
+		<img src="img/gif/christmas1.gif" class="snowysaid">
+		<script>
+		document.addEventListener("click", (e) => {
+
+		  const b = document.createElement("img");
+		  b.src = "img/gif/explode.gif";
+		  b.className = "yaderkaboom";
+		  b.style.left = e.clientX + "px";
+		  b.style.top = e.clientY + "px";
+		  document.body.appendChild(b);
+
+		  setTimeout(() => b.remove(), 600);
+		});
+		</script>
+
+
+	</body>
+</html>

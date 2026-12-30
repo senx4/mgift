@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+
+<!-- 
+// @>Переменная: [0009:РЫЧАГ] = Случайное число (1...3)
+// @>УСЛОВИЕ: Переменная [0009:РЫЧАГ] == 1
+//   @>Переключатель: [0062:рыч 1] = ВКЛ
+//   @>
+// : ИЛИ
+//   @>УСЛОВИЕ: Переменная [0009:РЫЧАГ] == 2
+//     @>Переключатель: [0063:рыч 2] = ВКЛ
+//     @>
+//   : ИЛИ
+//     @>УСЛОВИЕ: Переменная [0009:РЫЧАГ] == 3
+//       @>Переключатель: [0064:рыч 3] = ВКЛ
+//       @>
+//     : ИЛИ
+//       @>
+//     : КОНЕЦ
+//     @>
+//   : КОНЕЦ
+//   @>
+// : КОНЕЦ
+// @>Локальный переключатель: A = ВКЛ
+// @>
+ -->
+
+
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="VIEWPORT" content="width=device-width, initial-scale=1.0">
+		<title> // КОНКУРСЫ ОЧЕНЬ ИНТЕРЕСНЫЕ // </title>
+		<script>
+			let titleText = document.title;
+			setInterval(() => {
+			  titleText = titleText.substring(1) + titleText.charAt(0);
+			  document.title = titleText;
+			}, 250);
+		</script>
+		<link href="ico.ico" rel="ICON">
+			<style>
+				body{
+					margin: 0;
+					background: black;
+					color: green;
+					font-family: "Courier New";
+					padding: 40px;
+					min-height: 100vh;
+					box-sizing: border-box;
+				}
+				.line { margin: 6px 0; white-space: pre-wrap; }
+				.cursor::after {
+					content: "█";
+					animation: blink 1s steps(1) infinite;
+				}
+				@keyframes blink { 50% { opacity: 0; } }
+			</style>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<a href="index.html" class="horsehorsehorse">
+			<img src="img/gif/horsewalk.gif" style="width: 200px; display: block; padding: 30px;">
+		</a>
+		<div class="line">// HOROSHO. OCHEN HOROSHO</div>
+		<div class="line">// MEOW</div>
+		<div class="line">// PRODOLJAI</div>
+		
+		<button id="hackBtn" class="term-btn">&gt; <span class="line cursor">$ ENTER-PASSWORD-HERE</span></button>
+
+		<script>
+			const hackBtn = document.getElementById('hackBtn');
+
+			const PASS_OK = "33";
+			const NEXT_OK = "correct2.html";
+
+			const SECRETS = {
+				"67": "67.html",
+				"78": "78.html",
+				"87": "78.html",
+			};
+
+		  hackBtn.addEventListener('click', askPassword);
+
+		  function askPassword() {
+			const answer = prompt("VZGLIANI NA TO CHTO VNUTRI. KAKOV %. POLNYI.", "");
+
+		  if (answer === null) return;
+
+		  if (answer === PASS_OK) {
+			alert("DOBRO.");
+			window.location = NEXT_OK;
+		  } else if (SECRETS[answer]) {
+			window.location = SECRETS[answer];
+		  } else {
+			alert("NEPRAVILNO. POPROBUI ESHCHO RAZ.");
+			window.location = "wrong1.html";
+		  }
+		}
+		</script>
+		
+		<div id="gastergifbox">
+			<img src="img/gif/kittymushroom.gif" style="width: 180px;">
+			<img src="img/gif/remifula.gif" style="width: 300px;">
+			<img src="img/gif/patata.gif" style="width: 300px;">
+		</div>
+	</body>
+</html>

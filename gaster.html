@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="VIEWPORT" content="width=device-width, initial-scale=1.0">
+		<title> // КОНКУРСЫ ИНТЕРЕСНЫЕ // </title>
+		<script>
+			let titleText = document.title;
+			setInterval(() => {
+			  titleText = titleText.substring(1) + titleText.charAt(0);
+			  document.title = titleText;
+			}, 250);
+		</script>
+		<link href="ico.ico" rel="ICON">
+			<style>
+				body{
+					margin: 0;
+					background: black;
+					color: green;
+					font-family: "Courier New";
+					padding: 40px;
+					min-height: 100vh;
+					box-sizing: border-box;
+				}
+				.line { margin: 6px 0; white-space: pre-wrap; }
+				.cursor::after {
+					content: "█";
+					animation: blink 1s steps(1) infinite;
+				}
+				@keyframes blink { 50% { opacity: 0; } }
+			</style>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<a href="index.html" class="horsehorsehorse">
+			<img src="img/gif/horsewalk.gif" style="width: 200px; display: block; padding: 30px;">
+		</a>
+		<div class="line">// CONNECTION TERMINATED: ██████████ I AM NOT SORRY TO INTERRUPT YOU ELIZABETH</div>
+		<div class="line">// HO HO HO. ETO YA ZELYONIY GASTER</div>
+		<div class="line">// YA SPRYATAL OT PODAROK ZA SEM'YU CHELOVECHESKIMI DUSHA</div>
+		<div class="line">// OI YA HOTEL SKAZAT ZA SEM'YU PECHATYAMI</div>
+		<div class="line">// RAZGADAI MOI MEGA INTERESNYIE ZAGADKI I POSMOTRIM KTO TUT REAL'NY MYSTERY MAN</div>
+		<div class="line">// I NE OBRASHAI VNIMANIYA NA LOSHAD' ONA TUT KAK SYBMBOL UHODYASHEGO GODA KAK VY CHELOVEKI ETO NAZYVAETE</div>
+		<div class="line"> </div>
+		<button id="hackBtn" class="term-btn">&gt; <span class="line cursor">$ ENTER-PASSWORD-HERE</span></button>
+
+		<script>
+			const hackBtn = document.getElementById('hackBtn');
+
+			const PASS_OK = "CAT64";
+			const NEXT_OK = "correct1.html";
+
+			const SECRETS = {
+				"CAT67": "67.html",
+				"67": "67.html",
+				"CAT78": "78.html",
+				"CAT87": "78.html",
+				"87": "78.html",
+				"78": "78.html",
+			};
+
+		  hackBtn.addEventListener('click', askPassword);
+
+		  function askPassword() {
+			const answer = prompt("ANGLIYSKY. TA CHEI DOM TY SOHRANYALA. HOROSHO ZNAKOMOE CHISLO. SLITNO.", "");
+
+		  if (answer === null) return;
+
+		  if (answer === PASS_OK) {
+			alert("DOBRO.");
+			window.location = NEXT_OK;
+		  } else if (SECRETS[answer]) {
+			window.location = SECRETS[answer];
+		  } else {
+			alert("NEPRAVILNO. POPROBUI ESHCHO RAZ.");
+			window.location = "wrong.html";
+		  }
+		}
+		</script>
+		
+		<div id="gastergifbox">
+			<img src="img/gif/hachiware.gif" style="width: 200px;">
+			<img src="img/gif/jaga.gif" style="width: 200px;">
+			<img src="img/gif/mayomayo.gif" style="width: 200px;">
+		</div>
+	</body>
+</html>
